@@ -1,0 +1,27 @@
+
+     #a1 {
+         padding: 3%;
+         background-color: rgb(117, 95, 95);
+         margin: 5% 20%;
+         border: 5px solid black;
+         border-radius: 80px;
+         text-align: center;
+     }
+     .a3 {
+         border: 4px solid black;
+         width: 100%;
+         border-radius: 20px;
+     }
+
+     
+     /* map css */
+
+     .a4 {
+         border: 5px solid black;
+         display: flex;
+         justify-content: center;
+         height: 500px;
+         width: 100%;
+     }
+
+     
